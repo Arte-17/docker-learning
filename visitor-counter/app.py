@@ -1,8 +1,9 @@
+import os
 from flask import Flask
 import redis
 
 app = Flask(__name__)
-r = redis.Redis(host="redis", port=6379)
+r = redis.Redis(host=os.environ["REDIS_HOST"], port=6379)
 
 @app.route("/")
 def home():

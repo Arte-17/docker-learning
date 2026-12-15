@@ -1,6 +1,8 @@
 services:
   web:
     build: .
+    environment:
+      REDIS_HOST: redis
     ports:
       - "5002:5002"
     depends_on:

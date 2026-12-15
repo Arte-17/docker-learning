@@ -1,6 +1,6 @@
 services:
   web:
-    image: 472420292856.dkr.ecr.eu-north-1.amazonaws.com/hello-flask:mysql
+    build: .
     ports:
       - "5002:5002"
     depends_on:
